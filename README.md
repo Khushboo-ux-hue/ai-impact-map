@@ -9,7 +9,7 @@ Which business development tasks can AI assist, and what new skills will the tea
 2. Mark each as automate, assist or keep human
 3. Identify skill gaps
 4. Create a reskilling plan
-   
+5. ## Impact map
 | BD task | AI role | Skill to build |
 |---|---|---|
 | Finding leads | Assist | Checking lead quality |
